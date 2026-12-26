@@ -1,0 +1,20 @@
+:root {
+  color-scheme: dark;
+  --navy: #08111e;
+  --navy-soft: #0b1726;
+  --panel: #101e2e;
+  --panel-raised: #142438;
+  --line: #203147;
+  --line-soft: #192a3e;
+  --text: #f0f5f1;
+  --text-soft: #cfdbd2;
+  --muted: #8e9faf;
+  --subtle: #657789;
+  --green: #2eae59;
+  --green-bright: #69d982;
+  --green-soft: #143b2a;
+  --danger: #ff8585;
+  --warning: #e9c574;
+  --radius: 14px;
+  --radius-small: 10px;
+}
